@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <rect width="1280" height="640" fill="#FBF7F0"/>
+  <g transform="translate(90 96) scale(0.875)">
+  <circle cx="256" cy="256" r="246" fill="#F6EEE2"/>
+  <!-- shadow -->
+  <ellipse cx="236" cy="440" rx="120" ry="14" fill="#E3D6C3"/>
+  <!-- page body -->
+  <path d="M138 110 Q138 92 156 92 L282 92 L340 150 L340 404 Q340 422 322 422 L156 422 Q138 422 138 404 Z"
+        fill="#FFFFFF" stroke="#2B2B2B" stroke-width="10" stroke-linejoin="round"/>
+  <!-- folded corner -->
+  <path d="M282 92 L282 136 Q282 150 296 150 L340 150" fill="#F1E9DC" stroke="#2B2B2B" stroke-width="10" stroke-linejoin="round"/>
+  <!-- text lines on page -->
+  <rect x="170" y="130" width="80" height="11" rx="5.5" fill="#2B2B2B"/>
+  <rect x="170" y="340" width="132" height="9" rx="4.5" fill="#D8CFC3"/>
+  <rect x="170" y="362" width="104" height="9" rx="4.5" fill="#D8CFC3"/>
+  <rect x="170" y="384" width="120" height="9" rx="4.5" fill="#D8CFC3"/>
+  <!-- face -->
+  <ellipse cx="206" cy="232" rx="11" ry="15" fill="#2B2B2B"/>
+  <ellipse cx="268" cy="232" rx="11" ry="15" fill="#2B2B2B"/>
+  <circle cx="210" cy="226" r="4" fill="#FFFFFF"/>
+  <circle cx="272" cy="226" r="4" fill="#FFFFFF"/>
+  <ellipse cx="186" cy="268" rx="15" ry="9" fill="#F4A78F"/>
+  <ellipse cx="290" cy="268" rx="15" ry="9" fill="#F4A78F"/>
+  <path d="M214 270 Q237 294 260 270" fill="none" stroke="#2B2B2B" stroke-width="9" stroke-linecap="round"/>
+  <!-- arm holding the mask -->
+  <path d="M338 300 Q372 296 386 262" fill="none" stroke="#2B2B2B" stroke-width="10" stroke-linecap="round"/>
+  <!-- robot mask, tilted, being taken off -->
+  <g transform="rotate(16 404 206)">
+    <line x1="404" y1="128" x2="404" y2="104" stroke="#2B2B2B" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="404" cy="98" r="11" fill="#E07A5F" stroke="#2B2B2B" stroke-width="7"/>
+    <rect x="344" y="128" width="120" height="132" rx="24" fill="#B9C6D2" stroke="#2B2B2B" stroke-width="10"/>
+    <rect x="362" y="160" width="84" height="40" rx="12" fill="#2B2B2B"/>
+    <circle cx="384" cy="180" r="8" fill="#7FD9C8"/>
+    <circle cx="424" cy="180" r="8" fill="#7FD9C8"/>
+    <rect x="378" y="220" width="52" height="10" rx="5" fill="#2B2B2B"/>
+    <line x1="391" y1="220" x2="391" y2="230" stroke="#B9C6D2" stroke-width="4"/>
+    <line x1="404" y1="220" x2="404" y2="230" stroke="#B9C6D2" stroke-width="4"/>
+    <line x1="417" y1="220" x2="417" y2="230" stroke="#B9C6D2" stroke-width="4"/>
+  </g>
+  <!-- little hand -->
+  <circle cx="388" cy="258" r="13" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="9"/>
+  <!-- sparkle -->
+  <path d="M110 150 L116 166 L132 172 L116 178 L110 194 L104 178 L88 172 L104 166 Z" fill="#2F7D6D"/>
+  <path d="M420 330 L424 341 L435 345 L424 349 L420 360 L416 349 L405 345 L416 341 Z" fill="#E07A5F"/>
+</g>
+  <text x="620" y="290" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="120" font-weight="700" fill="#2B2B2B" letter-spacing="-3">de-ai</text>
+  <text x="626" y="360" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#2F7D6D">AI drafts it. You sign it.</text>
+  <text x="626" y="420" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" fill="#5B4F45">Client docs that read like you wrote them,</text>
+  <text x="626" y="458" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" fill="#5B4F45">without losing a single fact.</text>
+</svg>
