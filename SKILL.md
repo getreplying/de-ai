@@ -114,6 +114,7 @@ Keep it short and plain:
 - **Voice used:** tone skill, profile file, samples, or default.
 - **Tells:** how many found. Then list every tell still in the text, with where it is, and anything you weren't sure about. Write "none left" only if the fresh scan in Step 6 found none.
 - **Walls:** what you broke up (for example, 3 paragraphs split, 1 sequence turned into a numbered list).
+- **Scorecard:** a small before/after table with average sentence length, longest sentence, paragraphs over 80 words, semicolons and total words. If paragraphs over 80 words didn't go down, the walls aren't done: go back to walls-of-text.md before you report.
 - **Cuts:** each cut quoted word for word, or "nothing cut".
 - **Locked:** what you left word for word, including any text held by comments, and any lines you assumed were approved.
 - **Checks:** facts, locked text and length passed (or what failed and what you did about it).
