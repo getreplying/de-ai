@@ -100,10 +100,10 @@ Follow references/write-back.md for Google Docs and local files. Keep spacing be
 
 ## Step 6: Checks
 
-1. **Facts:** tick off every inventory item in the new version. Anything missing goes back in.
+1. **Facts:** tick off every inventory item in the new version. Anything missing goes back in. Also check that counts in a summary match the body ("five decisions" when the table lists six). Flag a mismatch to the user instead of guessing which side is right.
 2. **Locked text:** compare each locked passage character for character.
 3. **Length:** compare section word counts. A drop of more than about 10% means something was cut. Every cut must be repetition or filler, and must be in the report.
-4. **Tells:** scan the new version from scratch against groups A to G, hunting hardest for tells you added while fixing others (a new triad, uniform bullets, bold lead-ins on a new list). If you can start a fresh sub-agent, give it only the new version and references/tells.md and use its findings instead of your own. Don't grade your own homework if you don't have to.
+4. **Tells:** scan the new version from scratch against groups A to G, hunting hardest for tells you added while fixing others (a new triad, uniform bullets, bold lead-ins on a new list). If you can start a fresh sub-agent, give it only the new version and references/tells.md and use its findings instead of your own. Don't grade your own homework if you don't have to. Then check you didn't overcorrect: no forced personality, not every sentence punchy or every paragraph one line, and no dodging the exact word just because it's on a list. If it reads like an AI trying hard not to sound like one, simplify.
 5. **Voice:** read two or three paragraphs next to the voice source. Would they say this to this client?
 6. **Layout:** for docs, export or render and look at the changed parts.
 
