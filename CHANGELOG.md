@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.0 (2026-12-16)
+
+More tells, from a real roadmap rewrite and a review of the Zocks product writing style guide.
+
+- Group C: softer reframes ("While X may seem...", "At first glance..."), reframes split across two sentences, rhetorical questions that knock one idea down to set up another, reframe headings, empty openers, filler transitions and engagement bait. Fix rule: delete the rejected half. Contrast stays when it corrects a real fact.
+- Group D: more bloated verbs ("marks a", "boasts", "plays a role in", "aims to") and metaphors where a plain word works.
+- Group G and walls-of-text.md: table cells packed with semicolon chains get one item per line, in the same cell.
+- Checks: counts in a summary must match the body ("five decisions" when the table lists six). Mismatches are flagged, not guessed.
+- Checks: an overcorrection pass after the tell scan, so the rewrite doesn't read like an AI trying hard not to sound like one.
+
 ## 1.0.0 (2026-12-16)
 
 First public release.
