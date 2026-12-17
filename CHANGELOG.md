@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1 (2026-12-17)
+
+- Group E: naming the AI tool in the deliverable ("a Claude-assisted research workflow"). Remove it unless the client knows and it's part of the work.
+- Group F: agency shorthand the client never uses ("information-gain asset", "land-and-expand"), including in tables and captions.
+- Report: a before/after scorecard. If paragraphs over 80 words didn't go down, the walls aren't done.
+
 ## 1.1.0 (2026-12-16)
 
 More tells, from a real roadmap rewrite and a review of the Zocks product writing style guide.
