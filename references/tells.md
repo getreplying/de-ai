@@ -70,11 +70,13 @@ After: "This page is where buyers compare plans."
 - Knowledge-limit hedges: "as of my last update".
 - Curly quotes or odd characters pasted from a chat window into a plain doc.
 - Stiff one-liners: "Needs your review." Say it the way the sender would: "Flagging this one for your review."
+- Naming the AI tool in the deliverable: "a Claude-assisted research workflow", "ChatGPT found", "AI-assisted analysis", "the model". Remove it unless the client knows about it and it's part of the work. Describe what was actually done instead.
 
 ## F. Wrong reader
 
 - Explaining the client's own business or program back to them.
 - Explaining mechanics they didn't ask about (how search engines crawl, how AI answers are built).
+- The agency's internal shorthand the client never uses: "information-gain asset", "land-and-expand", "binding constraints". Say what it means in the client's words. Check tables and captions too, not just body text.
 
 ## G. Walls of text
 
