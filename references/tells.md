@@ -40,14 +40,24 @@ After: "The audit covers 40 pages, 12 templates and 3 subdomains. We've ranked t
 - One-line punchy closers and sayings: "And that changes everything."
 - Run-ups: "Here's the thing:", "The short answer?"
 - Arguing with an objection nobody raised.
+- Softer reframes that do the same thing: "While X may seem...", "At first glance...", "On the surface...", "Most people think X...", "X looks like the problem...", then a pivot to Y.
+- Reframes split across two sentences: "Most teams think they have a traffic problem. They have a conversion problem."
+- Rhetorical questions that knock down one idea to set up another: "Is this a traffic problem? No." Ask a question only when the reader actually needs to answer it.
+- Reframe headings: "Beyond X", "From X to Y", "The real problem", "What actually matters", "Not a X. A Y."
+- Empty openers: "It's worth noting", "It's important to note", "In order to", "Moving forward", "In other words", "To put this in perspective", "Let's dive in".
+- Filler transitions: Furthermore, Additionally, Moreover, That said, With that in mind, On top of that. Use a real link between the ideas, or none.
+- Engagement bait: "Let that sink in", "Read that again", "Full stop".
 
 Before: "This isn't just a content refresh. It's a visibility reset."
 After: "We're rewriting the five pages that used to bring in most of the demo requests."
 
+Fix for any reframe: delete the rejected half and say the positive claim directly. Contrast is fine when it corrects a real fact, date, number, name or scope ("the call is Tuesday, not Thursday"), never for drama.
+
 ## D. Inflation
 
 - Pitch words: leverage, robust, seamless, unlock, empower, elevate, holistic, comprehensive, actionable insights, strategic alignment, game-changer, transformative, landscape, delve, crucial, pivotal.
-- "Serves as", "stands as", "functions as" where "is" works.
+- "Serves as", "stands as", "functions as", "marks a", "represents a" where "is" works. "Boasts", "features", "offers a" where "has" works. "Plays a role in", "aims to", "seeks to" where a plain verb works.
+- Metaphors where a literal word works: north star, flywheel, moat, roadmap for, backbone of, bridge between, journey, landscape, and verbs like baked in, unpacked, distilled, sharpened, anchored, layered. Default to literal. Keep one only if it's shorter and clearer than the plain version.
 - Inflated significance: "a critical milestone", "plays a pivotal role".
 - Vague -ing tails: "..., highlighting the importance of trust."
 
@@ -77,3 +87,4 @@ Rough guides, not hard limits. See walls-of-text.md for how to fix them.
 - Several dates or milestones in one paragraph.
 - A section over about 150 words with no break.
 - More than one idea in a paragraph.
+- Table cells that pack several items into one semicolon chain: "Category roundup; first comparison pages; healthcare content; ..."
