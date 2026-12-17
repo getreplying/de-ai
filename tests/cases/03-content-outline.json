@@ -1,0 +1,19 @@
+{
+  "id": "03-content-outline",
+  "mode": "rewrite",
+  "before": "## Overview\n\nThis outline proposes a comprehensive statistics page designed to serve as the definitive resource on employee recognition. It's built to stand out in three ways:\n\n- **Fresher data:** Every stat is from 2024 or later.\n- **Primary sources:** Each stat links to the original study.\n- **Unique angles:** Sections on safety and healthcare competitors skip.\n\n## Section 1: Why recognition matters\n\nClient-approved intro (do not edit): \"Recognition isn't a perk. It's how good people decide to stay.\"\n\n- 21 stats total, 4 in this section\n- Nurse retention stat [PENDING client review]",
+  "after": "## What we're proposing\n\nWe're proposing a statistics page on employee recognition, meant to be the go-to source on the topic. Every stat on it is from 2024 or later, and each one links to the original study.\n\nIt also has sections on safety and healthcare, which competitors skip.\n\n## Section 1: Why recognition matters\n\nClient-approved intro (do not edit): \"Recognition isn't a perk. It's how good people decide to stay.\"\n\n- 21 stats total, 4 in this section\n- Nurse retention stat [PENDING client review]",
+  "must": [
+    "2024 or later",
+    "original study",
+    "safety and healthcare",
+    "21 stats total",
+    "4 in this section",
+    "[PENDING client review]"
+  ],
+  "locked": [
+    "\"Recognition isn't a perk. It's how good people decide to stay.\""
+  ],
+  "blind_decision": "rewrite",
+  "source": "blind run, 2026-12-16: fresh agent given only SKILL.md, references/ and the before text"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "01-roadmap-summary",
+  "mode": "rewrite",
+  "before": "# Q3 Search Roadmap\nPrepared for Dana Lee, Acme Rewards | Updated July 2, 2026\n\n## Executive Summary\n\nAcme Rewards is well-positioned to unlock significant growth in a rapidly evolving search landscape. While the brand performs strongly on branded queries, being described accurately in 41 out of 41 AI answers, it faces a pivotal discovery gap: it holds no top-10 ranking across the 22 commercial terms we track, appears in just 6.1% of non-branded AI answers against a 19.4% competitor average, and earns zero citations from comparison pages. This isn't just a content problem. It's an authority problem. The roadmap addresses this in three ways:\n\n- **Foundation:** Stabilize the March site move and fix tracking.\n- **Visibility:** Rebuild the pricing pages and industry hubs.\n- **Authority:** Earn citations from comparison and review sites.\n\n**Next step:** Dana to approve the comparison policy by July 15.",
+  "after": "# Q3 Search Roadmap\n\n## Where things stand\n\nAs of July 2, 2026, Acme Rewards is in a good position to grow in search. The brand does well when people search for it by name: AI answers described it accurately in 41 out of 41 cases.\n\nThe gap is in discovery, when people search without the brand name:\n\n- No top-10 ranking across the 22 commercial terms we track.\n- Acme Rewards appears in 6.1% of non-branded AI answers, against a 19.4% competitor average.\n- Zero citations from comparison pages.\n\nBetter content will help, but it won't close this gap on its own. The bigger problem is authority.\n\n## What we'll work on in Q3\n\nThe roadmap covers three pieces of work. We'll stabilize the March site move and fix tracking, and rebuild the pricing pages and industry hubs.\n\nTo close the authority gap, we'll also work on earning citations from comparison and review sites.\n\nWe need Dana Lee to approve the comparison policy by July 15.",
+  "must": [
+    "41 out of 41",
+    "22 commercial terms",
+    "6.1%",
+    "19.4%",
+    "zero citations",
+    "March site move",
+    "tracking",
+    "pricing pages",
+    "industry hubs",
+    "comparison and review sites",
+    "Dana",
+    "comparison policy",
+    "July 15"
+  ],
+  "locked": [],
+  "blind_decision": "rewrite",
+  "source": "blind run, 2026-12-16: fresh agent given only SKILL.md, references/ and the before text"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "02-leave-it-alone",
+  "mode": "triage",
+  "before": "Hi Priya,\n\nThanks for the time today. Quick recap of where we landed:\n\nWe're holding the pricing page launch until your legal team signs off on the new plan names. I'll check in with Marco on Thursday to see where that's at.\n\nOn the blog, we'll cut the 30 posts we flagged and redirect the 8 that still get traffic. I'll send the list over by Friday so you can take a last look before anything comes down.\n\nTalk soon,\nSam",
+  "after": null,
+  "must": [],
+  "locked": [],
+  "blind_decision": "leave",
+  "blind_output_unchanged": true,
+  "source": "blind run, 2026-12-16: fresh agent given only SKILL.md, references/ and the before text"
+}
