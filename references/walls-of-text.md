@@ -20,6 +20,7 @@ These numbers are starting points from editing practice, not research. Use judgm
 5. **Dates become a short dated list,** in order.
 6. **Long sentences split** at natural breaks. Words stay, periods get added.
 7. **Long sections get a plain sub-heading,** worded the way the sender would.
+8. **Packed table cells get one item per line,** inside the same cell. Same words, same row. Rows and columns never move.
 
 ## Don't trade one tell for another
 
